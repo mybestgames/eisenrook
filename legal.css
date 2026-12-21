@@ -1,0 +1,92 @@
+/* =========================================================
+   EisenRook — legal pages (privacy policy, data deletion)
+   Uses the site's colors and fonts from style.css.
+   ========================================================= */
+
+.legal {
+  padding: calc(var(--header-h) + 3rem) 0 5rem;
+}
+
+.legal-inner {
+  max-width: 780px;
+}
+
+.legal h1 {
+  font-size: clamp(2rem, 4.5vw, 2.8rem);
+  margin: 0.4rem 0 0.6rem;
+}
+
+.legal-updated {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 2.2rem;
+}
+
+.legal h2 {
+  font-size: 1.35rem;
+  margin: 2.4rem 0 0.7rem;
+}
+
+.legal p,
+.legal ul,
+.legal ol,
+.legal table {
+  margin-bottom: 1rem;
+}
+
+.legal ul,
+.legal ol {
+  padding-left: 1.4rem;
+}
+
+.legal li {
+  margin: 0.3rem 0;
+}
+
+.legal a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal code {
+  font-size: 0.92em;
+  color: var(--steel);
+}
+
+.legal .box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin: 0 0 1.5rem;
+}
+
+.legal table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.97rem;
+}
+
+.legal th,
+.legal td {
+  border: 1px solid var(--border);
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.legal th {
+  background: var(--bg-alt);
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
