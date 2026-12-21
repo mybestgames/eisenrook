@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EisenRook | Independent Game Studio</title>
+  <meta name="description" content="EisenRook is an independent game studio. Our first game, SpeedXFly, is in development.">
+  <meta name="theme-color" content="#0d0e11">
+
+  <!-- Favicon: the EisenRook rook mark -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ff6b1a' d='M7 4h4v3h2V4h6v3h2V4h4v7l-3 3v9l3 3v3H7v-3l3-3v-9l-3-3z'/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== Header ========== -->
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a href="#top" class="brand" aria-label="EisenRook home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M7 4h4v3h2V4h6v3h2V4h4v7l-3 3v9l3 3v3H7v-3l3-3v-9l-3-3z"/>
+        </svg>
+        <span class="brand-name">Eisen<span>Rook</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== Hero ========== -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Independent Game Studio</p>
+        <h1>Forging games<br>built to <span class="accent">move.</span></h1>
+        <p class="lead">
+          EisenRook is a small studio making fast, focused games with heart.
+          Our first title is on its way.
+        </p>
+        <div class="hero-actions">
+          <a href="#games" class="btn btn-primary">Meet SpeedXFly</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Games ========== -->
+    <section class="section" id="games">
+      <div class="container">
+        <p class="eyebrow reveal">Our Games</p>
+        <h2 class="reveal">First up: SpeedXFly</h2>
+
+        <article class="game-card reveal">
+          <div class="game-visual" aria-hidden="true">
+            <div class="speed-lines">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <span class="game-logo">Speed<span>X</span>Fly</span>
+          </div>
+
+          <div class="game-info">
+            <span class="badge">In Development</span>
+            <h3>SpeedXFly</h3>
+            <p>
+              Our debut game. It's all about speed and flight, and we can't wait
+              to show you more. Screenshots, trailers and a release date are coming soon.
+            </p>
+            <a href="#contact" class="btn btn-primary btn-small">Stay updated</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== About ========== -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow reveal">About the Studio</p>
+          <h2 class="reveal">Strong as iron.<br>Smart as a rook.</h2>
+        </div>
+        <div class="about-text reveal">
+          <p>
+            <strong>EisenRook</strong> takes its name from <em>Eisen</em>, the German word
+            for iron, and the rook: the steady, powerful piece on the chessboard.
+            That's how we like to build games: solid foundations and smart design.
+          </p>
+          <p>
+            We're an independent studio, which means every game we make is a game we
+            genuinely want to play. SpeedXFly is the first of many.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Contact ========== -->
+    <section class="section" id="contact">
+      <div class="container contact-box reveal">
+        <h2>Let's talk.</h2>
+        <p>Press, partnerships, or just want to say hi? Drop us a line.</p>
+        <!-- TODO: replace with your real studio email address -->
+        <a href="mailto:hello@eisenrook.com" class="btn btn-primary">hello@eisenrook.com</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> EisenRook. All rights reserved.</span>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
