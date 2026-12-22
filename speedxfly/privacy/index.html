@@ -41,7 +41,7 @@
     <div class="container legal-inner">
       <p class="eyebrow">SpeedXFly</p>
       <h1>SPEEDXFLY Privacy Policy</h1>
-      <p class="legal-updated">Last updated: 22 December 2026</p>
+      <p class="legal-updated">Last updated: 23 December 2026</p>
 
       <p>This policy explains what data the mobile game <strong>SPEEDXFLY</strong> (Android, package
       <code>com.eisenrook.speedxfly</code>) uses, why, who processes it, how long it is kept, and the choices and rights
@@ -51,7 +51,7 @@
       <div class="box">
       <strong>In short:</strong> the game works fully offline and keeps your progress on your phone. It does not ask for
       your name, contacts, photos or location. If you choose to sign in with Google, your progress is also kept in the
-      cloud, so another phone can go on with it; signing in is never required. With your consent where the law requires it, it sends
+      cloud, so another phone can go on with it; signing in is never required to play. With your consent where the law requires it, it sends
       anonymous play statistics and crash reports so we can improve the game. You can change that at any time in
       <em>Settings → Privacy</em>, and ask us to delete your data there or on our
       <a href="../delete/">data deletion page</a>.
@@ -72,12 +72,13 @@
 
       <h2>3. Signing in with Google (optional)</h2>
       <p>In <em>Settings → Account</em> you can sign in to keep your progress in the cloud and use it on several phones.
-      Signing in is never required. It works through a <strong>Unity Player Account</strong>: Unity's page opens in your
-      browser and you choose your Google account there. We never see your password. If you sign in:</p>
+      Signing in is never required to play. Your phone shows its own list of Google accounts and you pick one; we never see your
+      password. If you sign in:</p>
       <ul>
-      <li>Unity receives your Google account's email address and identifier and creates (or uses) your Unity Player
-      Account with them; its identifier is linked to your player ID;</li>
-      <li>the game receives that email address when you sign in. It does not keep the address itself: a shortened form
+      <li>Google gives the game a sign-in token that contains your Google account's identifier, email address, name and a
+      link to its picture. The game passes the token to Unity Authentication, which checks it and links your account's
+      identifier to your player ID. The game does not use or keep your name or your picture;</li>
+      <li>the game uses the email address when you sign in. It does not keep the address itself: a shortened form
       (such as <em>pl***@example.com</em>) stays on your phone to show you which account is signed in, and a coded form (a
       hash) is kept with your progress in the cloud. We use the coded form only to find your account when you ask us by email
       to delete it;</li>
@@ -130,10 +131,10 @@
       <tr><th>Service</th><th>Provider</th><th>What for</th></tr>
       <tr><td>Unity Authentication, Unity Analytics, Unity diagnostics</td><td>Unity Technologies</td><td>Player ID,
       play statistics, crash reports</td></tr>
-      <tr><td>Unity Player Accounts, Unity Cloud Save (only if you sign in)</td><td>Unity Technologies</td><td>Your sign-in,
+      <tr><td>Unity Authentication, Unity Cloud Save (only if you sign in)</td><td>Unity Technologies</td><td>Your sign-in,
       your progress in the cloud</td></tr>
-      <tr><td>Google account sign-in (only if you sign in)</td><td>Google</td><td>Confirms your Google account to
-      Unity</td></tr>
+      <tr><td>Sign in with Google (only if you sign in)</td><td>Google</td><td>Shows your accounts on your phone and confirms
+      the one you pick</td></tr>
       <tr><td>Google Play (distribution, Android vitals)</td><td>Google</td><td>Installing and updating the game, crash
       statistics</td></tr>
       </table>
@@ -151,9 +152,8 @@
       <a href="../delete/">data deletion page</a> if the game is no longer installed.</li>
       <li><strong>Delete your account in the game</strong> and your progress in the cloud: <em>Settings → Account → Delete
       account</em>.</li>
-      <li><strong>Your Unity Player Account</strong> may also be used by other games, so it is deleted separately, on
-      <a href="https://player-account.unity.com/delete-account">Unity's page</a>. Questions about it:
-      <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
+      <li><strong>In your Google account</strong> you can see that you signed in to SPEEDXFLY, and remove it, under
+      <a href="https://myaccount.google.com/connections">third-party apps and services</a>.</li>
       <li>Depending on where you live (for example under the GDPR, the UK GDPR or the California Consumer Privacy Act),
       you may also have the right to access your data, to correct it, to receive a copy, to object to or restrict its
       processing, and to complain to your data protection authority. Write to
