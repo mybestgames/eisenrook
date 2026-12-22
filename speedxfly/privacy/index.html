@@ -50,7 +50,8 @@
 
       <div class="box">
       <strong>In short:</strong> the game works fully offline and keeps your progress on your phone. It does not ask for
-      your name, email address, contacts, photos or location. With your consent where the law requires it, it sends
+      your name, contacts, photos or location. If you choose to sign in with Google, your progress is also kept in the
+      cloud, so another phone can go on with it; signing in is never required. With your consent where the law requires it, it sends
       anonymous play statistics and crash reports so we can improve the game. You can change that at any time in
       <em>Settings → Privacy</em>, and ask us to delete your data there or on our
       <a href="../delete/">data deletion page</a>.
@@ -58,7 +59,8 @@
 
       <h2>1. Data that stays on your phone</h2>
       <p>Your progress (coins, upgrades, unlocked highways, missions, settings, your chosen language), your best-run ghosts
-      and saved replays are stored on your phone only. We do not receive them. If Android's own backup is on, Android may
+      and saved replays are stored on your phone. Unless you sign in (section 3), we do not receive them. If Android's own
+      backup is on, Android may
       include the progress file in your Google account's device backup, so it can be restored on a new phone; that backup
       is handled by Google under Google's privacy policy, and we cannot read it.</p>
 
@@ -68,7 +70,27 @@
       same installation be counted together, and lets you quote it when you ask us to delete your data (you find it in
       <em>Settings → Privacy</em>).</p>
 
-      <h2>3. Play statistics (Unity Analytics)</h2>
+      <h2>3. Signing in with Google (optional)</h2>
+      <p>In <em>Settings → Account</em> you can sign in to keep your progress in the cloud and use it on several phones.
+      Signing in is never required. It works through a <strong>Unity Player Account</strong>: Unity's page opens in your
+      browser and you choose your Google account there. We never see your password. If you sign in:</p>
+      <ul>
+      <li>Unity receives your Google account's email address and identifier and creates (or uses) your Unity Player
+      Account with them; its identifier is linked to your player ID;</li>
+      <li>the game receives that email address when you sign in. It does not keep the address itself: a shortened form
+      (such as <em>pl***@example.com</em>) stays on your phone to show you which account is signed in, and a coded form (a
+      hash) is kept with your progress in the cloud. We use the coded form only to find your account when you ask us by email
+      to delete it;</li>
+      <li>your progress is stored with Unity Cloud Save: your player ID, coins, upgrades, unlocked highways and paints,
+      records, missions, achievements, counters such as the number of runs, the order numbers of purchases, and for each of
+      your phones a random installation ID with the time of its last change. Your ghosts and replays stay on the
+      phone.</li>
+      </ul>
+      <p><strong>Why:</strong> to give you your progress on every phone you sign in on. <strong>Legal basis</strong> (where
+      the GDPR applies): providing the service you asked for. We keep this data until you delete your account
+      (section 8).</p>
+
+      <h2>4. Play statistics (Unity Analytics)</h2>
       <p>If you agree (in the European Economic Area, the United Kingdom and Switzerland the game asks you first; elsewhere
       it tells you and you can switch it off), the game sends play statistics to Unity Analytics:</p>
       <ul>
@@ -83,7 +105,7 @@
       problems. <strong>Legal basis</strong> (where the GDPR applies): your consent. Statistics are never sent during a
       race; they are sent afterwards. Unity keeps this data for up to 13 months.</p>
 
-      <h2>4. Crash and error reports</h2>
+      <h2>5. Crash and error reports</h2>
       <p>When the game crashes or meets an error, a report is sent to Unity Diagnostics (Unity Technologies): the error and
       where in the game's code it happened, the phone's model and operating system, the game's version and a random
       installation ID. It contains nothing else about you. <strong>Why:</strong> to find and fix bugs.
@@ -92,13 +114,10 @@
       performance statistics (Android vitals) if you allowed your phone to share usage and diagnostics data with app
       developers in Android's settings.</p>
 
-      <h2>5. Features that come with later updates</h2>
+      <h2>6. Features that come with later updates</h2>
       <p>We will update this policy before each of these features reaches players, with the details of the data each
       uses:</p>
       <ul>
-      <li><strong>Sign in with Google (optional)</strong>, to keep your progress in the cloud and use it on another
-      phone: your Google account's identifier, linked to your player ID, and your progress stored with Unity Cloud Save.
-      Signing in is never required.</li>
       <li><strong>Purchases</strong> through Google Play: Google handles the payment; we receive only the order details
       (what was bought, an order number) to deliver it. We never see your card or bank details.</li>
       <li><strong>Ads</strong> through Unity LevelPlay and Unity Ads (rewarded ads you choose to watch, and a skippable
@@ -106,11 +125,15 @@
       ads. Personalised ads are shown only with your consent where the law requires it.</li>
       </ul>
 
-      <h2>6. Who processes your data</h2>
+      <h2>7. Who processes your data</h2>
       <table>
       <tr><th>Service</th><th>Provider</th><th>What for</th></tr>
       <tr><td>Unity Authentication, Unity Analytics, Unity diagnostics</td><td>Unity Technologies</td><td>Player ID,
       play statistics, crash reports</td></tr>
+      <tr><td>Unity Player Accounts, Unity Cloud Save (only if you sign in)</td><td>Unity Technologies</td><td>Your sign-in,
+      your progress in the cloud</td></tr>
+      <tr><td>Google account sign-in (only if you sign in)</td><td>Google</td><td>Confirms your Google account to
+      Unity</td></tr>
       <tr><td>Google Play (distribution, Android vitals)</td><td>Google</td><td>Installing and updating the game, crash
       statistics</td></tr>
       </table>
@@ -120,28 +143,33 @@
       in the United States, with the safeguards the law requires (such as the EU Standard Contractual Clauses). We do not
       sell your personal data.</p>
 
-      <h2>7. Your choices and rights</h2>
+      <h2>8. Your choices and rights</h2>
       <ul>
       <li><strong>Change your consent</strong> any time in <em>Settings → Privacy</em>; turning statistics off stops
       them at once.</li>
       <li><strong>Delete your data:</strong> <em>Settings → Privacy → Delete my data</em> in the game, or follow the
       <a href="../delete/">data deletion page</a> if the game is no longer installed.</li>
+      <li><strong>Delete your account in the game</strong> and your progress in the cloud: <em>Settings → Account → Delete
+      account</em>.</li>
+      <li><strong>Your Unity Player Account</strong> may also be used by other games, so it is deleted separately, on
+      <a href="https://player-account.unity.com/delete-account">Unity's page</a>. Questions about it:
+      <a href="mailto:unity-player-login-privacy@unity3d.com">unity-player-login-privacy@unity3d.com</a>.</li>
       <li>Depending on where you live (for example under the GDPR, the UK GDPR or the California Consumer Privacy Act),
       you may also have the right to access your data, to correct it, to receive a copy, to object to or restrict its
       processing, and to complain to your data protection authority. Write to
       <a href="mailto:info@eisenrook.com">info@eisenrook.com</a> with your player ID; we answer within one month.</li>
       </ul>
 
-      <h2>8. Children</h2>
+      <h2>9. Children</h2>
       <p>SPEEDXFLY is meant for players aged 13 and over and is not directed at children under 13. We do not knowingly
       collect personal data from children under 13; if you believe a child has used the game and data was sent, write
       to us and we will delete it.</p>
 
-      <h2>9. Security</h2>
+      <h2>10. Security</h2>
       <p>Data is sent over encrypted connections (HTTPS) to the providers above. No method is perfectly secure, but we
       collect as little as the game needs.</p>
 
-      <h2>10. Changes</h2>
+      <h2>11. Changes</h2>
       <p>When this policy changes, the date at the top changes, and important changes are shown in the game. Earlier
       versions stay in this page's public history.</p>
 
